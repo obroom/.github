@@ -2,9 +2,9 @@ Small, fast Windows software. Each app is one portable exe: no installer, no blo
 
 | Product | What it does | |
 |---|---|---|
-| **[HotKit](https://hotkit.app)** | Windows productivity utility: global hotkeys, text expansion, clipboard history, mouse gestures. | [Download](https://github.com/obroom/hotkit/releases) |
-| **[ObCommander](https://obcommander.com)** | A fast, portable dual-pane file manager for Windows, in the spirit of Total Commander. | [Download](https://github.com/obroom/obcommander/releases/latest) |
-| **[ObEdit](https://obedit.obroom.com)** | One better editor: light, instant, smooth. | [Download](https://github.com/obroom/obedit/releases) |
-| **[ObCleaner](https://github.com/obroom/obcleaner)** | Free, open-source Windows cleaner: junk cleaner, uninstaller with leftover scan, startup and context-menu manager, registry fixer, New-menu editor and file unlocker. | [Download](https://github.com/obroom/obcleaner/releases/latest) |
+| **[HotKit](https://hotkit.app)** | Productivity tool: global hotkeys, text expansion, clipboard history, mouse gestures. | [Download](https://github.com/obroom/hotkit/releases) |
+| **[ObCommander](https://obcommander.com)** | File manager: dual panes, undo for file operations, folder sizes, archives as folders. | [Download](https://github.com/obroom/obcommander/releases/latest) |
+| **[ObEdit](https://obedit.obroom.com)** | Text editor: instant huge files, previews, hex editing, file compare. | [Download](https://github.com/obroom/obedit/releases) |
+| **[ObCleaner](https://github.com/obroom/obcleaner)** | System cleaner: junk files, uninstaller, startup items, file unlocker. Free and open source. | [Download](https://github.com/obroom/obcleaner/releases/latest) |
 
 Questions or feedback: [support@obroom.com](mailto:support@obroom.com) · [obroom.com](https://obroom.com)
