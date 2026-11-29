@@ -6,5 +6,6 @@ Small, fast Windows software. Each app is one portable exe: no installer, no blo
 | **[ObCommander](https://obcommander.com)** | File manager: dual panes, undo for file operations, folder sizes, archives as folders. | [Download](https://github.com/obroom/obcommander/releases/latest) |
 | **[ObEdit](https://obedit.obroom.com)** | Text editor: instant huge files, previews, hex editing, file compare. | [Download](https://github.com/obroom/obedit/releases) |
 | **[ObCleaner](https://github.com/obroom/obcleaner)** | System cleaner: junk files, uninstaller, startup items, file unlocker. Free and open source. | [Download](https://github.com/obroom/obcleaner/releases/latest) |
+| **[ObTaskmgr](https://github.com/obroom/obtaskmgr)** | Task manager: processes, CPU and memory at a glance, opens instantly. Free and open source. | [Download](https://github.com/obroom/obtaskmgr/releases/latest) |
 
 Questions or feedback: [support@obroom.com](mailto:support@obroom.com) · [obroom.com](https://obroom.com)
