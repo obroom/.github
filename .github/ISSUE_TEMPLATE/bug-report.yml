@@ -1,39 +1,39 @@
-name: 问题反馈 / Bug report
-description: 软件出错或不正常 / Something is not working
+name: Bug report / 问题反馈
+description: Something is not working / 软件出错或不正常
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        这里所有人都能看到，请不要贴授权码、订单邮箱等个人信息。授权和付款的问题请发邮件：HotKit 用 support@hotkit.app，ObCommander 用 support@obcommander.com。
+        Everyone can see what you post here, so please leave out personal information such as your email address.
 
-        Everyone can see what you post here, so please do not include license keys, your order email address or other personal information. For license and payment questions, please email support@hotkit.app for HotKit or support@obcommander.com for ObCommander.
+        这里所有人都能看到，请不要贴邮箱等个人信息。
   - type: textarea
     id: problem
     attributes:
-      label: 出了什么问题，怎么重现？ / What went wrong, and how can we reproduce it?
+      label: What went wrong, and how can we reproduce it? / 出了什么问题，怎么重现？
     validations:
       required: true
   - type: input
     id: app-version
     attributes:
-      label: 软件版本 / App version
+      label: App version / 软件版本
     validations:
       required: true
   - type: input
     id: os-version
     attributes:
-      label: 系统版本 / OS version
+      label: OS version / 系统版本
       placeholder: Windows 11 / macOS 26 / Ubuntu 24.04
     validations:
       required: true
   - type: textarea
     id: screenshots
     attributes:
-      label: 截图 / Screenshots
-      description: 可以直接粘贴或拖进来 / Paste or drag images here
+      label: Screenshots / 截图
+      description: Paste or drag images here / 可以直接粘贴或拖进来
   - type: textarea
     id: logs
     attributes:
-      label: 日志 / Logs
-      description: 可以粘贴文字或拖入文件 / Paste text or drag a file here
+      label: Logs / 日志
+      description: Paste text or drag a file here / 可以粘贴文字或拖入文件
